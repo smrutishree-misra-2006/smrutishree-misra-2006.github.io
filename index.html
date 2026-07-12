@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smrutishree Misra | Tech Enthusiast & Builder</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#070b12;--card:#0f1724;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+--green:#5EFFA0;--purple:#a78bfa;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Space Grotesk',sans-serif}
+body:before{content:"";position:fixed;inset:0;background-image:radial-gradient(#1a2230 1px,transparent 1px);background-size:30px 30px;opacity:.4;pointer-events:none}
+.container{max-width:1200px;margin:auto;padding:0 24px;position:relative}
+nav{position:sticky;top:0;background:rgba(7,11,18,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:50}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo,.mono{font-family:'JetBrains Mono',monospace}
+nav a{color:var(--muted);text-decoration:none;margin-left:24px}
+nav a:hover{color:var(--green)}
+.hero{padding:100px 0 60px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px}
+h1{font-size:clamp(3rem,7vw,5rem);line-height:1}
+.accent{color:var(--green)}
+.subtitle{margin:24px 0;color:var(--muted);font-size:1.1rem;max-width:700px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;margin-right:10px}
+.primary{background:var(--green);color:#04110a}
+.ghost{border:1px solid var(--line);color:var(--text)}
+.terminal,.card{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.terminal{overflow:hidden;margin-top:40px}
+.bar{padding:12px 16px;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace}
+.bodyt{padding:20px;font-family:'JetBrains Mono',monospace;color:#cbd5e1}
+.line{opacity:0;animation:fade .6s forwards}
+.line.delay-1{animation-delay:.2s}
+.line.delay-2{animation-delay:.8s}
+.line.delay-3{animation-delay:1.4s}
+.line.delay-4{animation-delay:2s}
+.line.delay-5{animation-delay:2.6s}
+@keyframes fade{to{opacity:1}}
+.photo{height:340px;border-radius:16px;background:linear-gradient(135deg,#1e293b,#0f172a);display:flex;align-items:center;justify-content:center}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.photo span{font-size:6rem}
+section{padding:80px 0}
+.head{margin-bottom:30px}
+.tag{color:var(--purple);font-family:'JetBrains Mono',monospace;font-size:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{padding:24px;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:#334155}
+.project{display:flex;flex-direction:column}
+.project h3{margin-bottom:10px}
+.project p{color:var(--muted);flex-grow:1}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.badge{padding:4px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8rem}
+.proj-links{display:flex;gap:14px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.proj-links a{font-family:'JetBrains Mono',monospace;font-size:.82rem;color:var(--green);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.proj-links a:hover{text-decoration:underline}
+.proj-links a.demo{color:var(--purple)}
+.timeline{border-left:2px solid var(--line);padding-left:24px}
+.item{margin-bottom:30px}
+.item h3{margin-bottom:6px}
+.item p{color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+footer{text-align:center;padding:40px;color:var(--muted)}
+footer a{color:var(--green);text-decoration:none}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav">
+<div class="logo">Smrutishree Misra</div>
+<div>
+<a href="#about">About</a>
+<a href="#research">Research</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<div class="container">
+<section class="hero">
+<div class="hero-grid">
+<div>
+<div class="tag">STUDENT · BUILDER · TECH ENTHUSIAST</div>
+<h1>Curious About <span class="accent">Tech</span>, Learning by Building</h1>
+<p class="subtitle">
+Electronics & Telecommunication student exploring software systems and machine learning — from training vision transformers to building things from scratch.
+Always picking up something new and shipping it.
+</p>
+<a class="btn primary" href="#projects">View Work</a>
+<a class="btn ghost" href="https://github.com/smrutishree-misra-2006" target="_blank" rel="noopener">GitHub</a>
+
+<div class="terminal">
+<div class="bar">train_swinir.py</div>
+<div class="bodyt">
+<div class="line" style="animation-delay:.2s">$ python train_swinir.py --scale 4</div>
+<div class="line" style="animation-delay:.8s">Loading DIV2K dataset... OK</div>
+<div class="line" style="animation-delay:1.4s">Epoch 50/50 | Loss 0.034</div>
+<div class="line" style="animation-delay:2s">PSNR 22.52 dB | SSIM 0.633</div>
+<div class="line" style="animation-delay:2.6s">Model converged ✓</div>
+</div>
+</div>
+</div>
+
+<div class="photo">
+  <img src="img.png" alt="Smrutishree Misra" style="width:100%;height:100%;object-fit:cover;border-radius:16px">
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="head">
+<h2>About</h2>
+</div>
+<div class="card">
+<p>
+Final-year Electronics & Telecommunication Engineering student at VSSUT Burla, genuinely curious about how things work under the hood — software systems, machine learning, whatever's interesting.
+Learned ML research through a stint at NIT Rourkela, and learned systems by building things from scratch. Still learning, still building.
+</p>
+</div>
+</section>
+
+<section id="research">
+<div class="head">
+<h2>Research Focus</h2>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Multimodal Super Resolution</h3>
+<p>Fusion strategies for high-fidelity image reconstruction.</p>
+</div>
+<div class="card">
+<h3>Vision Transformers</h3>
+<p>Efficient transformer backbones for image restoration.</p>
+</div>
+<div class="card">
+<h3>Diffusion Models</h3>
+<p>Generative approaches for image enhancement.</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="head">
+<h2>Featured Projects</h2>
+</div>
+
+<div class="grid">
+
+<div class="card project">
+<h3>SwinIR Super Resolution</h3>
+<p>4× image super-resolution using transformer-based restoration trained on DIV2K.</p>
+<div class="badges">
+<span class="badge">PyTorch</span>
+<span class="badge">SwinIR</span>
+<span class="badge">PSNR 22.52</span>
+<span class="badge">SSIM 0.633</span>
+</div>
+<div class="proj-links">
+<a href="https://github.com/smrutishree-misra-2006/swinIR" target="_blank" rel="noopener">↗ Code</a>
+</div>
+</div>
+
+<div class="card project">
+<h3>MiniKV</h3>
+<p>In-memory key-value store with an HTTP server and full benchmarking suite; found and diagnosed a GIL-driven p99 latency spike at ~931 req/sec.</p>
+<div class="badges">
+<span class="badge">Python</span>
+<span class="badge">HTTP Server</span>
+<span class="badge">Systems</span>
+</div>
+<div class="proj-links">
+<a href="https://github.com/smrutishree-misra-2006/MiniKV" target="_blank" rel="noopener">↗ Code</a>
+</div>
+</div>
+
+<div class="card project">
+<h3>Crop Yield Predictor</h3>
+<p>End-to-end ML pipeline with feature engineering, model comparison, and Streamlit deployment.</p>
+<div class="badges">
+<span class="badge">Random Forest</span>
+<span class="badge">R² 0.99</span>
+<span class="badge">Streamlit</span>
+</div>
+<div class="proj-links">
+<a href="https://cropyieldpredictionforcrops.streamlit.app/" target="_blank" rel="noopener" class="demo">↗ Live Demo</a>
+</div>
+</div>
+
+<div class="card project">
+<h3>Retail Price Optimization</h3>
+<p>Data-driven pricing pipeline exploring elasticity and revenue-maximizing price points across retail SKUs.</p>
+<div class="badges">
+<span class="badge">Python</span>
+<span class="badge">Regression</span>
+<span class="badge">Pandas</span>
+</div>
+<div class="proj-links">
+<a href="https://github.com/smrutishree-misra-2006/Retail_price_optmization" target="_blank" rel="noopener">↗ Code</a>
+</div>
+</div>
+
+<div class="card project">
+<h3>Credit Card Fraud Detection</h3>
+<p>Fraud classification system with imbalance-aware preprocessing and evaluation.</p>
+<div class="badges">
+<span class="badge">Scikit-learn</span>
+<span class="badge">Logistic Regression</span>
+</div>
+<div class="proj-links">
+<a href="https://github.com/smrutishree-misra-2006/credit_card_detection" target="_blank" rel="noopener">↗ Code</a>
+</div>
+</div>
+
+<div class="card project">
+<h3>Algorch</h3>
+<p>Trie-based autocomplete and search engine achieving sub-0.1ms p50 latency at 1M indexed entries.</p>
+<div class="badges">
+<span class="badge">Python</span>
+<span class="badge">Trie</span>
+<span class="badge">Low Latency</span>
+</div>
+<div class="proj-links">
+<a href="https://github.com/smrutishree-misra-2006/Algorch" target="_blank" rel="noopener">↗ Code</a>
+</div>
+</div>
+
+<div class="card project">
+<h3>URL Shortener</h3>
+<p>Full-stack application with database-backed URL mapping and redirection.</p>
+<div class="badges">
+<span class="badge">Node.js</span>
+<span class="badge">MongoDB</span>
+<span class="badge">React</span>
+</div>
+<div class="proj-links">
+<a href="https://github.com/smrutishree-misra-2006/URL-Shortner" target="_blank" rel="noopener">↗ Code</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="head">
+<h2>Experience</h2>
+</div>
+<div class="timeline">
+<div class="item">
+<h3>Machine Learning Research Intern — NIT Rourkela</h3>
+<p>Researching multimodal image super-resolution using transformers and diffusion models.</p>
+</div>
+<div class="item">
+<h3>Web Development Intern — Vault of Codes</h3>
+<p>Developed responsive web interfaces and modern UI components.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="head">
+<h2>Skills</h2>
+</div>
+<div class="skills">
+<span>Python</span><span>C++</span><span>PyTorch</span><span>OpenCV</span>
+<span>Scikit-learn</span><span>Computer Vision</span><span>Transformers</span>
+<span>Diffusion Models</span><span>SQL</span><span>Git</span>
+</div>
+</section>
+
+<section id="contact">
+<div class="card" style="text-align:center">
+<h2>Let's Build Something Meaningful</h2>
+<p style="margin:20px 0;color:#94a3b8">Open to Software Engineering, ML, and anything that lets me keep learning and building.</p>
+<p>📧 smrutishreemisra@gmail.com</p>
+<p>💻 <a href="https://github.com/smrutishree-misra-2006" target="_blank" rel="noopener">github.com/smrutishree-misra-2006</a></p>
+</div>
+</section>
+
+<footer>
+Built while learning HTML • CSS • JavaScript
+</footer>
+</div>
+</body>
+</html>
